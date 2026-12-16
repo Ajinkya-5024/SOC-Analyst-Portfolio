@@ -1,0 +1,23 @@
+[
+  {
+    "type": "Repeated failures",
+    "key": [
+      "192.0.2.10",
+      "labuser",
+      "LAB-PC"
+    ],
+    "time": "2026-12-16T09:00:20Z",
+    "severity": "medium"
+  },
+  {
+    "type": "Success after failures",
+    "key": [
+      "192.0.2.10",
+      "labuser",
+      "LAB-PC"
+    ],
+    "time": "2026-12-16T09:00:35Z",
+    "severity": "high",
+    "note": "Suspicious, not proof of compromise"
+  }
+]
