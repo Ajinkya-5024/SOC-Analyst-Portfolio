@@ -1,0 +1,6 @@
+# Real-time data protection and incident response simulation
+AI-assisted defensive lab. Run from this directory: `python engine.py < events.jsonl` (Command Prompt or Bash), or PowerShell `Get-Content events.jsonl | python engine.py`. Tests: `python -m unittest -v`.
+
+Processes ordered synthetic events one at a time and immediately emits JSON decisions. Unauthorized read/export, five failed logins in five minutes, or more than 10 MB export per session in five minutes triggers simulated session quarantine. Subsequent requests for that session are denied. Normal authorized reads are allowed. Expected sample decisions: ALLOW, DENY, DENY, ALLOW, DENY. Thresholds are illustrative. Tests supplied, not executed in this upload.
+
+Production design: enforce server-side authorization before reads, integrate trusted identity and DLP telemetry, revoke tokens through identity provider, require MFA for recovery, encrypt data at rest and in transit, maintain immutable audit logs, and send alerts to SIEM. Analyst validates and approves restoration. No real data is encrypted, no real tokens revoked, no external notifications sent. This is not a production IDS/IPS or DLP. Assumes ordered trusted events, in-memory state, no persistence, no actual data plane integration; false positives and session rotation can bypass heuristics. Never deploy as-is.
