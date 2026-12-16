@@ -1,0 +1,5 @@
+{"time":"2026-12-16T10:00:00+00:00","user":"employee","session":"s1","type":"read","authorized":true}
+{"time":"2026-12-16T10:00:01+00:00","user":"guest","session":"s2","type":"read","authorized":false}
+{"time":"2026-12-16T10:00:02+00:00","user":"guest","session":"s2","type":"read","authorized":true}
+{"time":"2026-12-16T10:00:03+00:00","user":"employee","session":"s1","type":"export","authorized":true,"bytes":6000000}
+{"time":"2026-12-16T10:00:04+00:00","user":"employee","session":"s1","type":"export","authorized":true,"bytes":5000000}
