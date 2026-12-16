@@ -1,0 +1,67 @@
+[
+  {
+    "host": "LAB01",
+    "kind": "file_change",
+    "extension": ".locked",
+    "file": "sample0.locked"
+  },
+  {
+    "host": "LAB01",
+    "kind": "file_change",
+    "extension": ".locked",
+    "file": "sample1.locked"
+  },
+  {
+    "host": "LAB01",
+    "kind": "file_change",
+    "extension": ".locked",
+    "file": "sample2.locked"
+  },
+  {
+    "host": "LAB01",
+    "kind": "file_change",
+    "extension": ".locked",
+    "file": "sample3.locked"
+  },
+  {
+    "host": "LAB01",
+    "kind": "file_change",
+    "extension": ".locked",
+    "file": "sample4.locked"
+  },
+  {
+    "host": "LAB02",
+    "kind": "process",
+    "office_parent": true,
+    "shell_child": true
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_failure",
+    "user": "demo"
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_failure",
+    "user": "demo"
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_failure",
+    "user": "demo"
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_failure",
+    "user": "demo"
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_failure",
+    "user": "demo"
+  },
+  {
+    "host": "DC-LAB",
+    "kind": "ad_privileged_group_change"
+  }
+]
