@@ -1,0 +1,2 @@
+# Wireshark lab
+Open the synthetic PCAP from the local portfolio ZIP in Wireshark. Filters: `tcp.flags.syn == 1 && tcp.flags.ack == 0`, `ip.src == 192.0.2.10`, `tcp.port == 445`. Expected: five SYN packets to different destination ports on 198.51.100.20. This suggests scanning in the simulated scenario; real-world scanning requires context. No packets were sent to any network. Actual Wireshark testing pending.
