@@ -1,0 +1,2 @@
+# DP-LAB-001
+Synthetic guest session attempts unauthorized read: deny and quarantine. Subsequent read denied despite authorization flag. Separate employee session exceeds illustrative export threshold: deny and quarantine. Investigate legitimate business need, identity compromise, destination, sensitivity and audit trail. Escalate to SOC L2; restore access only after identity verification and authorized review. Preserve evidence; do not delete or automatically encrypt live business files. No real incident or containment occurred.
