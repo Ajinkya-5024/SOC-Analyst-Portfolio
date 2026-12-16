@@ -1,0 +1,7 @@
+From: IT Helpdesk <helpdesk@external.example>
+To: employee@company.example
+Reply-To: support@other.example
+Subject: Urgent password verification
+Authentication-Results: mx.company.example; spf=fail; dkim=none; dmarc=fail
+
+Verify your password immediately at https://login-check.example/verify or your account will be suspended.
