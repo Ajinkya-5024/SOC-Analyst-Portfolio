@@ -1,0 +1,2 @@
+# Phishing investigation
+Synthetic email: sample.eml. Indicators: external sender, mismatched reply-to, urgency, credential request and simulated authentication failures. Verdict: suspected credential phishing, high priority for triage. Do not click links. Preserve headers, report to security, search for matching messages and verify sender via trusted channel. If credentials were entered, escalate for session revocation and password reset. Authentication failures alone are not conclusive. All domains are reserved examples; no reputation lookup was performed.
