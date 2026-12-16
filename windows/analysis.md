@@ -1,0 +1,2 @@
+# Windows event investigation
+4625 = failed logon; 4624 = successful logon. Synthetic LAB-PC has six failures from 192.0.2.10 followed by success. Correlate account, source, host, logon type and time. Real Windows logs may lack source IP; this CSV is normalized and simplified. In Event Viewer > Windows Logs > Security, filter 4624 and 4625. Use only your own authorized machine. Do not deliberately lock accounts. Record actual observations separately.
